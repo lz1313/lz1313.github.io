@@ -12,11 +12,11 @@
 	<atom:link href="http://localhost/wordpress/feed/" rel="self" type="application/rss+xml" />
 	<link>http://www.zheli0416.com</link>
 	<description>Ph.D. Candidate, Electrical Engineering &#38; Computer Science, Syracuse University</description>
-	<lastBuildDate>Tue, 28 Nov 2017 20:14:43 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 05 Dec 2017 22:35:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=4.9</generator>
+	<generator>https://wordpress.org/?v=4.9.1</generator>
 	<item>
 		<title>A paper is accepted by FPGA 2018</title>
 		<link>http://www.zheli0416.com/2017/11/20/a-paper-is-accepted-by-fpga-2018/</link>
