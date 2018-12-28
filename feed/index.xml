@@ -11,11 +11,11 @@
 	<title>Zhe Li</title>
 	<atom:link href="http://www.zheli0416.com/feed/" rel="self" type="application/rss+xml" />
 	<link>http://www.zheli0416.com</link>
-	<description>Ph.D. Candidate, Electrical Engineering &#38; Computer Science, Syracuse University</description>
-	<lastBuildDate>Wed, 20 Jun 2018 05:19:31 +0000</lastBuildDate>
+	<description>Software Engineer in Research @ Google</description>
+	<lastBuildDate>Fri, 28 Dec 2018 00:02:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=4.9.6</generator>
+	<generator>https://wordpress.org/?v=5.0.2</generator>
 </channel>
 </rss>
