@@ -11,11 +11,11 @@
 	<atom:link href="http://www.zheli0416.com/comments/feed/" rel="self" type="application/rss+xml" />
 	<link>http://www.zheli0416.com</link>
 	<description>Software Engineer in Research @ Google</description>
-	<lastBuildDate>2019-08-25 17:27:19</lastBuildDate>
+	<lastBuildDate>2019-09-09 04:52:29</lastBuildDate>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=5.2.2</generator>
+	<generator>https://wordpress.org/?v=5.2.3</generator>
 </channel>
 </rss>
